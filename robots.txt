@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohamed01601.github.io/elmorshedy-factory/sitemap.xml
